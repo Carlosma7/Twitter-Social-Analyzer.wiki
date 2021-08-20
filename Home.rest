@@ -27,6 +27,8 @@ AUTHOR:
 ============
 Carlos Morales Aguilera (@carlosma7).
 
+MODULES:
+============
 * `Exceptions <https://github.com/Carlosma7/Twitter-Social-Analyzer/blob/master/src/exceptions.py>`_.
 * `Kivy <https://github.com/Carlosma7/Twitter-Social-Analyzer/blob/master/src/kivy_gui.py>`_.
 * `Twitter <https://github.com/Carlosma7/Twitter-Social-Analyzer/blob/master/src/twitter.py>`_.
