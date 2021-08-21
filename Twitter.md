@@ -57,5 +57,5 @@ Twitter Sentiment Analyzer that contains a tweepy API. It can search most popula
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Takes a topic and a number of tweets. Prints the n most popular tweets about the topic.
 
 
-| [< Previous](https://github.com/Carlosma7/Twitter-Social-Analyzer/wiki/Kivy) | [Next >](http://example.com/) |
+| [< Previous](https://github.com/Carlosma7/Twitter-Social-Analyzer/wiki/Kivy) | [Next >](https://github.com/Carlosma7/Twitter-Social-Analyzer/wiki/Wiki) |
 |-----------------------------------|-------------------------------|
