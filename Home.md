@@ -31,7 +31,7 @@ The main tools used are:
 
 ## Modules
 
-* [Exceptions](https://github.com/Carlosma7/Twitter-Social-Analyzer/blob/master/src/exceptions.py)
+* [Exceptions](https://github.com/Carlosma7/Twitter-Social-Analyzer/wiki/Exceptions)
 * [Kivy](https://github.com/Carlosma7/Twitter-Social-Analyzer/blob/master/src/kivy_gui.py)
 * [Twitter](https://github.com/Carlosma7/Twitter-Social-Analyzer/blob/master/src/twitter.py)
 * [Wiki](https://github.com/Carlosma7/Twitter-Social-Analyzer/blob/master/src/wiki.py)
