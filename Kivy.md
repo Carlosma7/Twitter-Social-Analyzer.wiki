@@ -72,5 +72,5 @@ GUI App that contains all the Twitter Analyzer service.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Takes the button callback instance. Defines a new window with a word cloud associated to the topic.
 
 
-| [< Previous](https://github.com/Carlosma7/Twitter-Social-Analyzer/wiki/Exceptions) | [Next >](http://example.com/) |
+| [< Previous](https://github.com/Carlosma7/Twitter-Social-Analyzer/wiki/Exceptions) | [Next >](https://github.com/Carlosma7/Twitter-Social-Analyzer/wiki/Twitter) |
 |-----------------------------------|-------------------------------|
